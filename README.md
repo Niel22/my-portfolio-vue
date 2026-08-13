@@ -34,3 +34,18 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+I recently just completed my portfolio. 
+Full updated with top projects i have worked on and my work experiences so far as a software developer.
+
+I work closely with PHP and Javascript frameworks to deliver cut edging solutions for businesses and organisations. Be it as a backend developer, frontend or as a fullstack developer. 
+
+I am also experienced with deploying applications to CPanels and Virtual Private Hostings Services (VPS) coupled with setting up github actions for continous integration and continous deployment.
+
+I am open for collaborations, full time opportunities, freelancing gigs, branding or referrals. I am known for my speed in delivering jobs and just not speed, accurate testing to ensure it meets your requirements.
+
+Portfolio Link: https://www.niel-dev.vercel.app
+Github Link: https://github.com/Niel22
+
+- NI EL
+

@@ -1,12 +1,112 @@
 export const projects = [
   {
+  name: "ELDA Institute Learning Management System (LMS)",
+  slug: "elda-institute-learning-management-system",
+  role: "Fullstack Developer",
+  overview: [
+    "A comprehensive Learning Management System developed for the Enterprise and Leadership Development Academy (ELDA) to support professional, leadership, and executive development programmes.",
+    "The platform enables learners to discover programmes, enrol in courses, and access learning resources while giving administrators tools to manage courses, learners, and platform operations.",
+    "The system is integrated with ELDA's public marketing website through backend APIs that power programme information and enrolment functionality."
+  ],
+  features: [
+    "Course and programme browsing that allows learners to explore available leadership and professional development programmes.",
+    "Online course enrolment that allows learners to register for programmes directly through the platform.",
+    "Learner dashboard for accessing enrolled programmes, learning materials, and course-related information.",
+    "Course management tools for administrators to create, organize, and manage programmes and learning content.",
+    "User management for managing learners and their access to available programmes and platform resources.",
+    "Public website integration that displays programme information and connects prospective learners with the enrolment process."
+  ],
+  technologyUsed: [
+    "Laravel",
+    "Inertia.js",
+    "React",
+    "MySQL",
+    "REST APIs",
+    "Authentication & Authorization",
+    "VPS Deployment"
+  ],
+  link: "https://www.elda.institute/",
+  github: "",
+  img: "elda.png",
+  bgColor: "bg-green-400"
+},
+{
+  name: "Edurate – Lecturer Rating & Review Platform",
+  slug: "edurate-lecturer-rating-platform",
+  role: "Lead Backend Developer",
+  overview: [
+    "A platform designed to allow students to rate and review lecturers within their respective institutions.",
+    "The platform provides students with a structured way to share feedback while organizing lecturers and institutions within a centralized system.",
+    "I led the backend development, handling the application's architecture, APIs, database design, and core business logic."
+  ],
+  features: [
+    "Student accounts that allow learners to create profiles and interact with lecturers within their institution.",
+    "Lecturer profiles that provide students with information about lecturers available within their respective institutions.",
+    "Lecturer rating functionality that allows students to rate lecturers based on their experience.",
+    "Lecturer review functionality that allows students to share written feedback and experiences about their lecturers.",
+    "Institution-based organization that connects students and lecturers to their respective schools for more relevant ratings and reviews.",
+    "Rating and review history that allows users to view feedback and overall ratings associated with lecturers."
+  ],
+  technologyUsed: [
+    "Backend Development",
+    "REST APIs",
+    "Database Design",
+    "Authentication & Authorization",
+    "Business Logic"
+  ],
+  link: "http://edurate-frontend.vercel.app/",
+  github: "",
+  img: "edurate.png",
+  bgColor: "bg-orange-400"
+},
+{
+  name: "Petrobase Learning Management System (LMS)",
+  slug: "petrobase-learning-management-system",
+  role: "Fullstack Developer",
+  overview: [
+    "A comprehensive Learning Management System developed for Petrobase, an oil and gas company offering petroleum engineering courses and professional training.",
+    "The platform streamlines how students discover, purchase, and enrol in training programmes while providing dedicated dashboards for managing different areas of the LMS.",
+    "Built as a full-stack solution covering the frontend, backend, database, API integration, and production deployment."
+  ],
+  features: [
+    "Course discovery that allows learners to browse available petroleum engineering courses and training programmes.",
+    "Online course enrolment that allows learners to register for selected training programmes through the platform.",
+    "Course purchasing that allows learners to purchase training programmes and gain access to their enrolled courses.",
+    "Learner dashboard for accessing enrolled courses, tracking learning activities, and managing their account.",
+    "Instructor dashboard for managing assigned courses and relevant learning content.",
+    "Administrative dashboards for managing courses, learners, instructors, transactions, and other LMS operations.",
+    "Transaction management for tracking course purchases and learner payment records."
+  ],
+  technologyUsed: [
+    "Next.js",
+    "Laravel",
+    "MySQL",
+    "REST APIs",
+    "Authentication & Authorization",
+    "Payment Integration",
+    "VPS Deployment"
+  ],
+  link: "https://petrobase-lms.vercel.app/",
+  github: "",
+  img: "petrobase.png",
+  bgColor: "bg-yellow-400"
+},
+
+  {
     name: "POS Inventory System",
     slug: "pos-inventory-system",
     role: "Backend Developer",
-    description: [
+    overview: [
       "A full SaaS Point of Sale and Inventory Management system built to help small and medium businesses run daily operations without confusion or manual errors.",
-      "The system allows businesses to create accounts and manage multiple stores from one dashboard. Each store can track sales, purchases, inventory levels, and transaction history in real time.",
-      "It is designed for business owners who want visibility and control over their operations without relying on spreadsheets or paper records."
+      "The system allows businesses to create accounts and manage multiple stores from one dashboard, tracking sales, purchases, inventory levels, and transaction history in real time.",
+      "Designed for business owners who want visibility and control over their operations without relying on spreadsheets or paper records."
+    ],
+    features: [
+      "Multi-store management from a single business account, letting owners switch between store locations without needing separate logins or dashboards.",
+      "Real-time inventory tracking that updates stock levels the moment a sale or purchase happens, so counts stay accurate across all connected stores.",
+      "Detailed sales and purchase history logged per store, giving owners a clear record of what moved, when, and at what price.",
+      "Role-based access for staff, so cashiers, store managers, and business owners each see only the tools relevant to their responsibilities.",
+      "Authentication and multi-business logic built to isolate each business's data safely, even though they run on the same platform."
     ],
     technologyUsed: [
       "React.js",
@@ -26,10 +126,17 @@ export const projects = [
     name: "Hospital Management System",
     slug: "hospital-management-system",
     role: "Backend Developer",
-    description: [
+    overview: [
       "A comprehensive Hospital Management System developed for Federal Polytechnic Ilaro to streamline medical and administrative operations.",
       "The platform manages patient records, appointments, medical histories, staff schedules, and billing seamlessly.",
       "Designed to improve operational efficiency, reduce manual errors, and provide real-time insights for healthcare administrators."
+    ],
+    features: [
+      "Centralized patient records that keep medical history, past visits, and prescriptions linked together, so staff always have full context during treatment.",
+      "Appointment scheduling that coordinates across departments, reducing double-bookings and helping patients get routed to the right specialist.",
+      "Staff schedule and shift management, giving administrators a clear view of who is on duty and when across the hospital.",
+      "Billing directly tied to patient visits and treatments, cutting down on manual reconciliation between medical records and payments.",
+      "Role-based access control so doctors, nurses, and administrative staff only interact with the data relevant to their role, keeping sensitive records protected."
     ],
     technologyUsed: [
       "Laravel",
@@ -49,10 +156,16 @@ export const projects = [
     name: "Pharmacy Management System",
     slug: "drug-management-system",
     role: "Backend Developer",
-    description: [
+    overview: [
       "A complete pharmacy management system designed to handle inventory, sales, supplier coordination, and customer purchases in one platform.",
-      "The system includes role-based dashboards for admins, suppliers, and customers.",
-      "It reduces manual tracking and improves accountability across all roles."
+      "The system includes role-based dashboards for admins, suppliers, and customers, reducing manual tracking and improving accountability across all roles."
+    ],
+    features: [
+      "Customer-facing sales flow with real-time stock checks, so customers only see and purchase items that are actually available.",
+      "Row-level locking on inventory during checkout, preventing two customers from buying the last unit of the same item at the same time.",
+      "Managed database transactions that keep orders consistent, ensuring a sale either fully completes or fully rolls back with no partial updates.",
+      "Supplier coordination tools that let admins track incoming stock and manage supplier relationships from the same dashboard.",
+      "Migration templates built to catch drift between database columns and model definitions, keeping the system stable as it evolves."
     ],
     technologyUsed: [
       "Node.js",
@@ -73,10 +186,15 @@ export const projects = [
     name: "Nirvana Initiative NGO Website",
     slug: "nirvana-initiative",
     role: "Backend Developer",
-    description: [
+    overview: [
       "A professional NGO website built to establish trust, communicate impact clearly, and encourage donations.",
-      "The platform presents the organization’s mission, programs, and achievements in a clear and accessible way.",
-      "Secure online donations are integrated to make supporting the organization simple and reliable."
+      "The platform presents the organization's mission, programs, and achievements in a clear and accessible way, with secure online donations integrated to make supporting the organization simple and reliable."
+    ],
+    features: [
+      "Mission, programs, and impact pages structured to build trust with first-time visitors and potential donors.",
+      "Secure online donation flow integrated with Paystack, with clear confirmation states so donors know their contribution went through.",
+      "Responsive design built mobile-first, since a large share of NGO site visitors browse and donate from their phones.",
+      "Content structured so non-technical staff at the organization can update programs and impact stories without developer help."
     ],
     technologyUsed: [
       "Next.js",
@@ -95,10 +213,15 @@ export const projects = [
     name: "Nigeria Central – Europe Chamber of Commerce",
     slug: "ncecc-trade",
     role: "Fullstack Developer",
-    description: [
+    overview: [
       "A corporate trade platform connecting Nigerian businesses with partners across Central Europe.",
-      "The platform supports trade facilitation and cross-border collaboration.",
-      "It provides a strong digital presence for international partnerships."
+      "The platform supports trade facilitation and cross-border collaboration, providing a strong digital presence for international partnerships."
+    ],
+    features: [
+      "Business directory and partnership showcase presenting member organizations across both regions in a structured, searchable format.",
+      "Trade facilitation content organized so Nigerian and Central European audiences can each find information relevant to them.",
+      "Responsive, corporate-grade UI designed to reflect the credibility expected of a cross-border trade organization.",
+      "Contact and inquiry flow that routes prospective partners to the right point of contact for follow-up."
     ],
     technologyUsed: [
       "React.js",
@@ -117,10 +240,16 @@ export const projects = [
     name: "Regional Trade Institute",
     slug: "regional-trade-institute",
     role: "Backend Developer",
-    description: [
+    overview: [
       "An education and trade platform connecting Africa and Central Europe.",
-      "Users can browse programs, add courses to cart, and pay online.",
-      "The system supports growth and future integrations."
+      "Users can browse programs, add courses to cart, and pay online, with the system built to support future growth and integrations."
+    ],
+    features: [
+      "Course and program catalog with browsing and filtering, helping users find relevant programs quickly.",
+      "Cart-based checkout that lets users add multiple programs before completing a single payment.",
+      "Online payment integrated through Paystack, handling enrollment confirmation as soon as payment clears.",
+      "Backend structured to make adding new programs and updating existing ones straightforward for administrators.",
+      "System architecture built with future integrations in mind, so new payment methods or program types can be added without a rebuild."
     ],
     technologyUsed: [
       "React.js",
@@ -139,10 +268,16 @@ export const projects = [
     name: "CMS Dashboard",
     slug: "cms-dashboard",
     role: "Backend Developer",
-    description: [
+    overview: [
       "A centralized CMS for managing multiple websites from one dashboard.",
-      "Admins can update content without developer support.",
-      "Used across multiple production platforms."
+      "Admins can update content across production platforms without developer support, reducing turnaround time for content changes."
+    ],
+    features: [
+      "Single dashboard controlling content across multiple live websites, removing the need to log into separate admin panels per site.",
+      "Role-based access control so different admins can be scoped to manage only the sites or sections relevant to them.",
+      "No-code content updates that let non-technical staff publish changes directly, cutting out developer bottlenecks.",
+      "Reusable content types designed to work across different site frontends without duplicating logic for each one.",
+      "Actively used in production across several live platforms, proving out the system under real day-to-day use."
     ],
     technologyUsed: [
       "React.js",
@@ -161,11 +296,17 @@ export const projects = [
     name: "Assessment & Recruitment Portal",
     slug: "assessment-recruitment-portal",
     role: "Fullstack Developer",
-    description: [
+    overview: [
       "An internal assessment system used by organizations to evaluate potential employees during recruitment.",
       "Supports multiple question types including objective, MCQ, true or false, and theory questions where candidates submit written answers.",
-      "Tests can be created per job role so all applicants for that role take the same assessment.",
-      "Admins can also schedule and assign timed tests to specific individuals, with access restricted to the assigned time window."
+      "Tests can be created per job role, and admins can schedule and assign timed tests to specific individuals with access restricted to the assigned time window."
+    ],
+    features: [
+      "Multiple question types supported in one engine, including objective, MCQ, true/false, and written theory questions.",
+      "Per-role test creation so every applicant for a given job role takes the exact same assessment, keeping evaluation fair and consistent.",
+      "Timed test scheduling with server-side enforced access windows, so a test can only be opened and submitted within its assigned time — even if a candidate tries to manipulate their device clock.",
+      "Auto-grading for objective and MCQ questions, saving reviewers time and reducing scoring inconsistencies.",
+      "Admin scheduling tools that let organizations assign specific tests to specific individuals ahead of time."
     ],
     technologyUsed: [
       "Blade",
@@ -180,50 +321,6 @@ export const projects = [
     github: "https://github.com/Niel22/Internal-Assessment-Portal.git",
     img: "assesment.png",
     bgColor: "bg-emerald-400"
-  },
-
-  {
-    name: "Shoes E-Commerce Platform",
-    slug: "shoes-ecommerce",
-    role: "Fullstack Developer",
-    description: [
-      "A complete e-commerce platform for selling shoes online.",
-      "Supports product browsing, cart, checkout, and user accounts.",
-      "Built with core e-commerce business logic."
-    ],
-    technologyUsed: [
-      "Laravel",
-      "Livewire",
-      "MySQL",
-      "Bootstrap CSS",
-      "E-commerce Business Logic"
-    ],
-    link: "https://womarkbuy.com/",
-    github: "https://github.com/Niel22/shoe-website",
-    img: "womarkbuy.png",
-    bgColor: "bg-indigo-500"
-  },
-
-  {
-    name: "Blog Platform with RBAC",
-    slug: "blog-platform",
-    role: "Fullstack Developer",
-    description: [
-      "A blog platform with structured publishing workflows.",
-      "Admins manage roles, authors create content, editors review posts.",
-      "Ensures content quality and accountability."
-    ],
-    technologyUsed: [
-      "Laravel",
-      "Livewire",
-      "MySQL",
-      "Bootstrap CSS",
-      "Role-Based Access Control"
-    ],
-    link: "https://blog.womarkbuy.com/",
-    github: "https://github.com/Niel22/blog",
-    img: "blog.png",
-    bgColor: "bg-green-400"
   },
 ];
 
