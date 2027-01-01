@@ -1,5 +1,59 @@
 export const projects = [
   {
+    name: "Zoop Ordering & Delivery Platform",
+    slug: "zoop-ordering-delivery-platform",
+    role: "Fullstack Developer",
+    overview: [
+      "An ordering and delivery platform built for customers and businesses in Ilaro.",
+      "Zoop makes it easier for customers to discover available products, place orders, and have them delivered to their location."
+    ],
+    features: [
+      "Product and service discovery for customers in Ilaro.",
+      "Online ordering flow that lets customers select items and submit delivery requests.",
+      "Order management tools for tracking incoming orders and delivery progress.",
+      "Delivery coordination that connects orders with their intended destinations."
+    ],
+    technologyUsed: [
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "MySQL",
+      "REST APIs"
+    ],
+    link: "https://zoop.com.ng",
+    github: "",
+    img: "zoop.png",
+    bgColor: "bg-orange-400"
+  },
+
+  {
+    name: "Fountain of Life Healthcare",
+    slug: "fountain-of-life-healthcare",
+    role: "Backend Developer",
+    overview: [
+      "An information website for Fountain of Life Healthcare that presents the organization's services and healthcare information.",
+      "I developed the backend that powers the website's CMS and admin dashboard, allowing the team to update the site's content without developer support."
+    ],
+    features: [
+      "Healthcare information pages that communicate the organization's services and information to visitors.",
+      "Content management system for creating and updating website content.",
+      "Admin dashboard that gives the Fountain of Life team control over the website's content.",
+      "Backend services that connect the CMS and admin dashboard to the public website."
+    ],
+    technologyUsed: [
+      "Backend Development",
+      "CMS Development",
+      "Admin Dashboard",
+      "REST APIs",
+      "Content Management Logic"
+    ],
+    link: "petrobasetraininginstitute.com",
+    github: "",
+    img: "fountain_of_life.png",
+    bgColor: "bg-blue-400"
+  },
+
+  {
   name: "ELDA Institute Learning Management System (LMS)",
   slug: "elda-institute-learning-management-system",
   role: "Fullstack Developer",
@@ -86,7 +140,7 @@ export const projects = [
     "Payment Integration",
     "VPS Deployment"
   ],
-  link: "https://petrobase-lms.vercel.app/",
+  link: "https://www.petrobasetraininginstitute.com/",
   github: "",
   img: "petrobase.png",
   bgColor: "bg-yellow-400"
@@ -116,7 +170,7 @@ export const projects = [
       "REST APIs",
       "Authentication & Multi-business Logic"
     ],
-    link: "https://pos-inventory-green.vercel.app/",
+    link: "https://zealpos-system.vercel.app/",
     github: "",
     img: "pos.png",
     bgColor: "bg-blue-400"
@@ -176,7 +230,7 @@ export const projects = [
       "Authentication & Role-Based Access Control",
       "POS Business Logic"
     ],
-    link: "https://zamfara-pharmacy-api.vercel.app",
+    link: "https://zmdrugs.live",
     github: "",
     img: "pharamacy.png",
     bgColor: "bg-purple-400"
@@ -292,36 +346,6 @@ export const projects = [
     bgColor: "bg-pink-400"
   },
 
-  {
-    name: "Assessment & Recruitment Portal",
-    slug: "assessment-recruitment-portal",
-    role: "Fullstack Developer",
-    overview: [
-      "An internal assessment system used by organizations to evaluate potential employees during recruitment.",
-      "Supports multiple question types including objective, MCQ, true or false, and theory questions where candidates submit written answers.",
-      "Tests can be created per job role, and admins can schedule and assign timed tests to specific individuals with access restricted to the assigned time window."
-    ],
-    features: [
-      "Multiple question types supported in one engine, including objective, MCQ, true/false, and written theory questions.",
-      "Per-role test creation so every applicant for a given job role takes the exact same assessment, keeping evaluation fair and consistent.",
-      "Timed test scheduling with server-side enforced access windows, so a test can only be opened and submitted within its assigned time — even if a candidate tries to manipulate their device clock.",
-      "Auto-grading for objective and MCQ questions, saving reviewers time and reducing scoring inconsistencies.",
-      "Admin scheduling tools that let organizations assign specific tests to specific individuals ahead of time."
-    ],
-    technologyUsed: [
-      "Blade",
-      "Tailwindcss",
-      "Vanilla Javascript",
-      "Laravel",
-      "Authentication & Authorization",
-      "Role-Based Access Control",
-      "Timed Test Scheduling Logic"
-    ],
-    link: "",
-    github: "https://github.com/Niel22/Internal-Assessment-Portal.git",
-    img: "assesment.png",
-    bgColor: "bg-emerald-400"
-  },
 ];
 
 
